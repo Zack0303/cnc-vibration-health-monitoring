@@ -12,7 +12,7 @@ build/
 *.egg-info/
 
 # Data & large binaries (never commit raw/processed datasets)
-data/
+/data/
 *.h5
 *.hdf5
 *.parquet
