@@ -1,0 +1,185 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-28T20:11:25.049143+00:00",
+    "sample_id": "M01_OP06_bad_M01_Aug_2021_OP06_002",
+    "machine_id": "M01",
+    "operation_id": "OP06",
+    "timeframe": "2021-08",
+    "model_name": "sup_lgbm",
+    "anomaly_score": 0.9971,
+    "conformal_alpha": 0.1,
+    "p_value_good": 0.0061,
+    "p_value_bad": 0.9167,
+    "conformal_decision": "BAD",
+    "severity": "CRITICAL",
+    "requires_human_review": false,
+    "dominant_axis": "y",
+    "dominant_frequency_band_hz": "0-50 Hz",
+    "top_drivers": [
+      {
+        "feature": "z_zcr",
+        "axis": "z",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 0.2335,
+        "shap_value": 2.1957
+      },
+      {
+        "feature": "y_band_0_50_ratio",
+        "axis": "y",
+        "domain": "frequency",
+        "band_hz": "0-50 Hz",
+        "feature_value": 0.0144,
+        "shap_value": 1.8385
+      },
+      {
+        "feature": "abs_corr_yz",
+        "axis": "coupling",
+        "domain": "coupling",
+        "band_hz": null,
+        "feature_value": 0.202,
+        "shap_value": 1.2034
+      },
+      {
+        "feature": "y_mad",
+        "axis": "y",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 412.1628,
+        "shap_value": 0.9471
+      },
+      {
+        "feature": "z_band_200_300_ratio",
+        "axis": "z",
+        "domain": "frequency",
+        "band_hz": "200-300 Hz",
+        "feature_value": 0.912,
+        "shap_value": 0.6484
+      }
+    ],
+    "recommended_action": "Inspect spindle/tooling along Y-axis in 0-50 Hz; dispatch maintenance agent for SOP & work-order lookup."
+  },
+  {
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-28T20:11:25.049498+00:00",
+    "sample_id": "M02_OP00_good_M02_Feb_2021_OP00_003",
+    "machine_id": "M02",
+    "operation_id": "OP00",
+    "timeframe": "2021-02",
+    "model_name": "sup_lgbm",
+    "anomaly_score": 0.7131,
+    "conformal_alpha": 0.1,
+    "p_value_good": 0.0061,
+    "p_value_bad": 0.0833,
+    "conformal_decision": "ABSTAIN",
+    "severity": "REVIEW",
+    "requires_human_review": true,
+    "dominant_axis": "z",
+    "dominant_frequency_band_hz": "200-300 Hz",
+    "top_drivers": [
+      {
+        "feature": "z_zcr",
+        "axis": "z",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 0.268,
+        "shap_value": 1.7995
+      },
+      {
+        "feature": "z_band_200_300_ratio",
+        "axis": "z",
+        "domain": "frequency",
+        "band_hz": "200-300 Hz",
+        "feature_value": 0.7123,
+        "shap_value": 1.3106
+      },
+      {
+        "feature": "abs_corr_yz",
+        "axis": "coupling",
+        "domain": "coupling",
+        "band_hz": null,
+        "feature_value": 0.1076,
+        "shap_value": 0.5095
+      },
+      {
+        "feature": "y_impulse_factor",
+        "axis": "y",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 12.6461,
+        "shap_value": 0.4543
+      },
+      {
+        "feature": "y_zcr",
+        "axis": "y",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 0.3775,
+        "shap_value": 0.3244
+      }
+    ],
+    "recommended_action": "Low conformal confidence (possible shift near Z-axis in 200-300 Hz); route to technician review before stoppage."
+  },
+  {
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-28T20:11:25.049630+00:00",
+    "sample_id": "M01_OP01_good_M01_Feb_2020_OP01_000",
+    "machine_id": "M01",
+    "operation_id": "OP01",
+    "timeframe": "2020-02",
+    "model_name": "sup_lgbm",
+    "anomaly_score": 0.0024,
+    "conformal_alpha": 0.1,
+    "p_value_good": 1.0,
+    "p_value_bad": 0.0833,
+    "conformal_decision": "GOOD",
+    "severity": "INFO",
+    "requires_human_review": false,
+    "dominant_axis": "y",
+    "dominant_frequency_band_hz": "0-50 Hz",
+    "top_drivers": [
+      {
+        "feature": "z_zcr",
+        "axis": "z",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 0.3327,
+        "shap_value": -0.3413
+      },
+      {
+        "feature": "abs_corr_yz",
+        "axis": "coupling",
+        "domain": "coupling",
+        "band_hz": null,
+        "feature_value": 0.0142,
+        "shap_value": -0.1822
+      },
+      {
+        "feature": "y_band_0_50_ratio",
+        "axis": "y",
+        "domain": "frequency",
+        "band_hz": "0-50 Hz",
+        "feature_value": 0.1869,
+        "shap_value": -0.1655
+      },
+      {
+        "feature": "y_mad",
+        "axis": "y",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 85.9908,
+        "shap_value": -0.1473
+      },
+      {
+        "feature": "y_impulse_factor",
+        "axis": "y",
+        "domain": "time",
+        "band_hz": null,
+        "feature_value": 31.0633,
+        "shap_value": -0.1028
+      }
+    ],
+    "recommended_action": "Operating within calibrated healthy envelope; continue nominal monitoring."
+  }
+]

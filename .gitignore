@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Data & large binaries (never commit raw/processed datasets)
+data/
+*.h5
+*.hdf5
+*.parquet
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Notebooks & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*

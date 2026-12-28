@@ -1,0 +1,65 @@
+feature,axis,domain,band_hz,mean_abs_shap_all,mean_abs_shap_bad,mean_signed_shap_bad
+y_band_0_50_ratio,y,frequency,0-50 Hz,0.2239,1.6359,1.5702
+z_zcr,z,time,non_band,0.7563,1.5963,1.3165
+abs_corr_yz,coupling,coupling,non_band,0.4454,0.8822,0.6524
+y_mad,y,time,non_band,0.2852,0.7823,0.7504
+y_impulse_factor,y,time,non_band,0.2074,0.3782,0.303
+z_band_200_300_ratio,z,frequency,200-300 Hz,0.4056,0.3722,0.3301
+abs_corr_xy,coupling,coupling,non_band,0.1175,0.2952,0.2724
+y_band_200_300_ratio,y,frequency,200-300 Hz,0.0928,0.2892,0.2665
+y_zcr,y,time,non_band,0.1484,0.277,0.2299
+y_crest_factor,y,time,non_band,0.1453,0.2684,0.2119
+x_band_100_200_ratio,x,frequency,100-200 Hz,0.0794,0.2313,0.2152
+z_crest_factor,z,time,non_band,0.1892,0.2242,0.196
+x_band_200_300_ratio,x,frequency,200-300 Hz,0.1046,0.203,0.2002
+x_band_600_800_ratio,x,frequency,600-800 Hz,0.1118,0.1913,0.1913
+z_impulse_factor,z,time,non_band,0.1234,0.1735,0.1531
+x_zcr,x,time,non_band,0.0177,0.0735,0.0583
+y_band_50_100_ratio,y,frequency,50-100 Hz,0.0312,0.0673,0.0672
+y_band_450_600_ratio,y,frequency,450-600 Hz,0.0272,0.0471,0.0471
+x_mad,x,time,non_band,0.0129,0.0379,0.0379
+z_band_0_50_ratio,z,frequency,0-50 Hz,0.029,0.036,0.0318
+x_impulse_factor,x,time,non_band,0.0111,0.0331,0.0305
+z_kurtosis,z,time,non_band,0.0187,0.028,0.0256
+z_band_100_200_ratio,z,frequency,100-200 Hz,0.009,0.0247,0.0059
+z_band_800_1000_ratio,z,frequency,800-1000 Hz,0.0142,0.0218,0.0151
+x_band_50_100_ratio,x,frequency,50-100 Hz,0.0102,0.0208,0.01
+z_mad,z,time,non_band,0.0097,0.0202,0.0167
+x_band_450_600_ratio,x,frequency,450-600 Hz,0.0074,0.02,0.0174
+x_band_0_50_ratio,x,frequency,0-50 Hz,0.008,0.0186,0.0186
+x_spectral_centroid,x,frequency,non_band,0.0063,0.0148,0.0148
+x_skew,x,time,non_band,0.0078,0.0135,0.0066
+x_peak_freq,x,frequency,non_band,0.0054,0.0123,0.0103
+y_spectral_entropy,y,frequency,non_band,0.008,0.0121,0.0086
+z_energy_share,z,coupling,non_band,0.0066,0.0109,0.0086
+z_skew,z,time,non_band,0.0029,0.0102,0.0045
+abs_corr_xz,coupling,coupling,non_band,0.0051,0.0097,0.0068
+y_kurtosis,y,time,non_band,0.0058,0.0091,0.006
+y_energy_share,y,coupling,non_band,0.0024,0.0084,0.008
+x_rms,x,time,non_band,0.001,0.0081,0.0079
+x_spectral_entropy,x,frequency,non_band,0.0035,0.0079,0.0073
+x_crest_factor,x,time,non_band,0.0057,0.0078,0.007
+z_rms,z,time,non_band,0.0033,0.007,0.007
+x_log_total_power,x,frequency,non_band,0.005,0.006,0.0028
+x_kurtosis,x,time,non_band,0.0015,0.0052,0.0044
+x_band_800_1000_ratio,x,frequency,800-1000 Hz,0.002,0.0037,0.0025
+z_band_300_450_ratio,z,frequency,300-450 Hz,0.001,0.0035,0.0029
+y_band_100_200_ratio,y,frequency,100-200 Hz,0.0007,0.0021,0.002
+y_rms,y,time,non_band,0.0018,0.0006,-0.0006
+x_band_300_450_ratio,x,frequency,300-450 Hz,0.0003,0.0001,-0.0001
+z_peak_freq,z,frequency,non_band,0.0,0.0,0.0
+y_skew,y,time,non_band,0.0,0.0,0.0
+y_log_total_power,y,frequency,non_band,0.0,0.0,0.0
+x_energy_share,x,coupling,non_band,0.0,0.0,0.0
+vec_rms,coupling,coupling,non_band,0.0,0.0,0.0
+z_spectral_entropy,z,frequency,non_band,0.0,0.0,0.0
+z_band_600_800_ratio,z,frequency,600-800 Hz,0.0,0.0,0.0
+z_spectral_centroid,z,frequency,non_band,0.0,0.0,0.0
+y_peak_freq,y,frequency,non_band,0.0,0.0,0.0
+y_band_300_450_ratio,y,frequency,300-450 Hz,0.0,0.0,0.0
+z_band_50_100_ratio,z,frequency,50-100 Hz,0.0,0.0,0.0
+y_band_600_800_ratio,y,frequency,600-800 Hz,0.0,0.0,0.0
+z_log_total_power,z,frequency,non_band,0.0,0.0,0.0
+y_spectral_centroid,y,frequency,non_band,0.0,0.0,0.0
+y_band_800_1000_ratio,y,frequency,800-1000 Hz,0.0,0.0,0.0
+z_band_450_600_ratio,z,frequency,450-600 Hz,0.0,0.0,0.0

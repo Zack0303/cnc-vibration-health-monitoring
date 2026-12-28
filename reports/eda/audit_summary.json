@@ -1,0 +1,222 @@
+{
+  "total_files": 1702,
+  "good_count": 1632,
+  "bad_count": 70,
+  "bad_rate": 0.041128,
+  "total_size_mb": 908.12,
+  "sampling_rate_hz": 2000,
+  "dtypes": {
+    "float64": 810,
+    "int64": 765,
+    "float32": 127
+  },
+  "quality_checks": {
+    "read_failures": 0,
+    "filename_parse_failures": 0,
+    "path_filename_mismatches": 0,
+    "files_with_nan": 0,
+    "files_with_inf": 0,
+    "files_with_zero_length": 0,
+    "files_with_zero_var_axis": 0,
+    "files_with_extreme_spikes": 1691,
+    "duplicate_sample_ids": 0
+  },
+  "signal_length_samples": {
+    "0.0": 26793,
+    "0.05": 43008,
+    "0.25": 62747,
+    "0.5": 87040,
+    "0.75": 130048,
+    "0.95": 220108,
+    "1.0": 317440
+  },
+  "signal_duration_sec": {
+    "0.0": 13.396,
+    "0.05": 21.504,
+    "0.25": 31.373,
+    "0.5": 43.52,
+    "0.75": 65.024,
+    "0.95": 110.054,
+    "1.0": 158.72
+  },
+  "by_machine": [
+    {
+      "machine_id": "M01",
+      "total": 519,
+      "bad": 34,
+      "good": 485,
+      "bad_rate": 0.06551059730250482
+    },
+    {
+      "machine_id": "M02",
+      "total": 644,
+      "bad": 27,
+      "good": 617,
+      "bad_rate": 0.04192546583850932
+    },
+    {
+      "machine_id": "M03",
+      "total": 539,
+      "bad": 9,
+      "good": 530,
+      "bad_rate": 0.016697588126159554
+    }
+  ],
+  "by_timeframe": [
+    {
+      "timeframe": "2019-02",
+      "timeframe_label": "Feb_2019",
+      "total": 124,
+      "bad": 39,
+      "good": 85,
+      "bad_rate": 0.31451612903225806
+    },
+    {
+      "timeframe": "2019-08",
+      "timeframe_label": "Aug_2019",
+      "total": 738,
+      "bad": 14,
+      "good": 724,
+      "bad_rate": 0.018970189701897018
+    },
+    {
+      "timeframe": "2020-02",
+      "timeframe_label": "Feb_2020",
+      "total": 272,
+      "bad": 0,
+      "good": 272,
+      "bad_rate": 0.0
+    },
+    {
+      "timeframe": "2020-08",
+      "timeframe_label": "Aug_2020",
+      "total": 99,
+      "bad": 0,
+      "good": 99,
+      "bad_rate": 0.0
+    },
+    {
+      "timeframe": "2021-02",
+      "timeframe_label": "Feb_2021",
+      "total": 349,
+      "bad": 8,
+      "good": 341,
+      "bad_rate": 0.022922636103151862
+    },
+    {
+      "timeframe": "2021-08",
+      "timeframe_label": "Aug_2021",
+      "total": 120,
+      "bad": 9,
+      "good": 111,
+      "bad_rate": 0.075
+    }
+  ],
+  "by_operation": [
+    {
+      "operation_id": "OP00",
+      "total": 84,
+      "bad": 1,
+      "good": 83,
+      "bad_rate": 0.011904761904761904
+    },
+    {
+      "operation_id": "OP01",
+      "total": 143,
+      "bad": 7,
+      "good": 136,
+      "bad_rate": 0.04895104895104895
+    },
+    {
+      "operation_id": "OP02",
+      "total": 152,
+      "bad": 4,
+      "good": 148,
+      "bad_rate": 0.02631578947368421
+    },
+    {
+      "operation_id": "OP03",
+      "total": 70,
+      "bad": 2,
+      "good": 68,
+      "bad_rate": 0.02857142857142857
+    },
+    {
+      "operation_id": "OP04",
+      "total": 112,
+      "bad": 7,
+      "good": 105,
+      "bad_rate": 0.0625
+    },
+    {
+      "operation_id": "OP05",
+      "total": 120,
+      "bad": 6,
+      "good": 114,
+      "bad_rate": 0.05
+    },
+    {
+      "operation_id": "OP06",
+      "total": 88,
+      "bad": 4,
+      "good": 84,
+      "bad_rate": 0.045454545454545456
+    },
+    {
+      "operation_id": "OP07",
+      "total": 158,
+      "bad": 10,
+      "good": 148,
+      "bad_rate": 0.06329113924050633
+    },
+    {
+      "operation_id": "OP08",
+      "total": 119,
+      "bad": 7,
+      "good": 112,
+      "bad_rate": 0.058823529411764705
+    },
+    {
+      "operation_id": "OP09",
+      "total": 114,
+      "bad": 1,
+      "good": 113,
+      "bad_rate": 0.008771929824561403
+    },
+    {
+      "operation_id": "OP10",
+      "total": 119,
+      "bad": 7,
+      "good": 112,
+      "bad_rate": 0.058823529411764705
+    },
+    {
+      "operation_id": "OP11",
+      "total": 74,
+      "bad": 6,
+      "good": 68,
+      "bad_rate": 0.08108108108108109
+    },
+    {
+      "operation_id": "OP12",
+      "total": 123,
+      "bad": 5,
+      "good": 118,
+      "bad_rate": 0.04065040650406504
+    },
+    {
+      "operation_id": "OP13",
+      "total": 142,
+      "bad": 0,
+      "good": 142,
+      "bad_rate": 0.0
+    },
+    {
+      "operation_id": "OP14",
+      "total": 84,
+      "bad": 3,
+      "good": 81,
+      "bad_rate": 0.03571428571428571
+    }
+  ]
+}

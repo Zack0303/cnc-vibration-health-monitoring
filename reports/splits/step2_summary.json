@@ -1,0 +1,62 @@
+{
+  "total_samples": 1702,
+  "benchmarks": [
+    "group_operation",
+    "lomo",
+    "random_stratified",
+    "temporal_drift"
+  ],
+  "total_folds": 15,
+  "probe_mean_roc_auc": {
+    "all_shortcuts": {
+      "group_operation": 0.8382,
+      "lomo": 0.8048,
+      "random_stratified": 0.8354,
+      "temporal_drift": 0.501
+    },
+    "dc_offset_only": {
+      "group_operation": 0.7407,
+      "lomo": 0.4571,
+      "random_stratified": 0.7411,
+      "temporal_drift": 0.2568
+    },
+    "dtype_only": {
+      "group_operation": 0.85,
+      "lomo": 0.7865,
+      "random_stratified": 0.8397,
+      "temporal_drift": 0.5217
+    },
+    "duration_only": {
+      "group_operation": 0.7326,
+      "lomo": 0.6671,
+      "random_stratified": 0.6389,
+      "temporal_drift": 0.5547
+    }
+  },
+  "probe_mean_pr_auc": {
+    "all_shortcuts": {
+      "group_operation": 0.382,
+      "lomo": 0.294,
+      "random_stratified": 0.3732,
+      "temporal_drift": 0.0302
+    },
+    "dc_offset_only": {
+      "group_operation": 0.5094,
+      "lomo": 0.0866,
+      "random_stratified": 0.4323,
+      "temporal_drift": 0.019
+    },
+    "dtype_only": {
+      "group_operation": 0.2691,
+      "lomo": 0.2104,
+      "random_stratified": 0.2776,
+      "temporal_drift": 0.0292
+    },
+    "duration_only": {
+      "group_operation": 0.507,
+      "lomo": 0.3004,
+      "random_stratified": 0.2611,
+      "temporal_drift": 0.1832
+    }
+  }
+}

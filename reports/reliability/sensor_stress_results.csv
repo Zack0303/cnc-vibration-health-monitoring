@@ -1,0 +1,17 @@
+stress_type,scenario,model,pr_auc,roc_auc
+noise_snr,clean,sup_lgbm,0.6701,0.9199
+noise_snr,clean,sup_1dcnn,0.768,0.9129
+noise_snr,snr_20dB,sup_lgbm,0.6768,0.9182
+noise_snr,snr_20dB,sup_1dcnn,0.7547,0.9087
+noise_snr,snr_10dB,sup_lgbm,0.5844,0.9076
+noise_snr,snr_10dB,sup_1dcnn,0.5164,0.85
+noise_snr,snr_5dB,sup_lgbm,0.6052,0.9275
+noise_snr,snr_5dB,sup_1dcnn,0.3392,0.7704
+noise_snr,snr_0dB,sup_lgbm,0.6752,0.9108
+noise_snr,snr_0dB,sup_1dcnn,0.2205,0.7121
+axis_dropout,drop_X,sup_lgbm,0.5949,0.9051
+axis_dropout,drop_X,sup_1dcnn,0.6669,0.8483
+axis_dropout,drop_Y,sup_lgbm,0.6273,0.8977
+axis_dropout,drop_Y,sup_1dcnn,0.5796,0.9302
+axis_dropout,drop_Z,sup_lgbm,0.5555,0.9346
+axis_dropout,drop_Z,sup_1dcnn,0.6191,0.8849
