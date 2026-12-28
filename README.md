@@ -1,10 +1,13 @@
 # CNC Vibration Health Monitoring
 
+[![CI](https://github.com/Zack0303/cnc-vibration-health-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/Zack0303/cnc-vibration-health-monitoring/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Leakage-Free Generalization Benchmarks, Conformal Uncertainty Quantification, Sensor Robustness & Explainable Fault Diagnostics on Real-World Bosch CNC Data**
 
 Built on the open-source Bosch Research brownfield CNC milling dataset (`boschresearch/CNC_Machining`: 3 machines `M01–M03` × 15 operations `OP00–OP14` × 6 timeframes across 2018–2021, 2,000 Hz tri-axial acceleration, 1,702 recordings, 4.11% anomaly rate).
 
-Designed as the **edge signal-intelligence layer** that pairs with [`industrial-maintenance-ai-assistant`](../industrial-maintenance-ai-assistant): high-frequency vibration models filter 96% nominal noise at millisecond latency and emit calibrated, physically attributed JSON alerts to an upstream LLM maintenance agent.
+Designed as the **edge signal-intelligence layer** that pairs with [`industrial-maintenance-ai-assistant`](https://github.com/Zack0303/industrial-maintenance-ai-assistant): high-frequency vibration models filter 96% nominal noise at millisecond latency and emit calibrated, physically attributed JSON alerts to an upstream LLM maintenance agent.
 
 ---
 
